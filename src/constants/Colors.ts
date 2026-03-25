@@ -1,0 +1,73 @@
+import { ColorTokens } from '../types';
+
+const tileColorsLight: ColorTokens['tiles'] = {
+  2:     { background: '#eee4da', text: '#776e65' },
+  4:     { background: '#ede0c8', text: '#776e65' },
+  8:     { background: '#f2b179', text: '#f9f6f2' },
+  16:    { background: '#f59563', text: '#f9f6f2' },
+  32:    { background: '#f67c5f', text: '#f9f6f2' },
+  64:    { background: '#f65e3b', text: '#f9f6f2' },
+  128:   { background: '#edcf72', text: '#f9f6f2' },
+  256:   { background: '#edcc61', text: '#f9f6f2' },
+  512:   { background: '#edc850', text: '#f9f6f2' },
+  1024:  { background: '#edc53f', text: '#f9f6f2' },
+  2048:  { background: '#edc22e', text: '#f9f6f2' },
+  super: { background: '#3c3a32', text: '#f9f6f2' },
+};
+
+const tileColorsDark: ColorTokens['tiles'] = {
+  2:     { background: '#4a4540', text: '#d4c9b8' },
+  4:     { background: '#534a3a', text: '#d4c9b8' },
+  8:     { background: '#a05c2a', text: '#f9f6f2' },
+  16:    { background: '#b05020', text: '#f9f6f2' },
+  32:    { background: '#b04030', text: '#f9f6f2' },
+  64:    { background: '#c03010', text: '#f9f6f2' },
+  128:   { background: '#b09030', text: '#f9f6f2' },
+  256:   { background: '#b08c25', text: '#f9f6f2' },
+  512:   { background: '#b08818', text: '#f9f6f2' },
+  1024:  { background: '#c09010', text: '#f9f6f2' },
+  2048:  { background: '#d09a00', text: '#f9f6f2' },
+  super: { background: '#d4af37', text: '#1a1a1a' },
+};
+
+export const LightColors: ColorTokens = {
+  background: '#faf8ef',
+  boardBackground: '#bbada0',
+  cellBackground: '#cdc1b4',
+  tiles: tileColorsLight,
+  headerText: '#776e65',
+  scoreCardBackground: '#bbada0',
+  scoreCardText: '#f9f6f2',
+  scoreCardLabel: '#eee4da',
+  buttonBackground: '#8f7a66',
+  buttonText: '#f9f6f2',
+  modalOverlay: 'rgba(238, 228, 218, 0.73)',
+  modalBackground: '#ffffff',
+  modalText: '#776e65',
+  modalSubText: '#bbada0',
+  tabBarBackground: '#faf8ef',
+  tabBarActiveTint: '#776e65',
+  tabBarInactiveTint: '#bbada0',
+  tabBarBorder: '#e0d6cc',
+};
+
+export const DarkColors: ColorTokens = {
+  background: '#1a1a1a',
+  boardBackground: '#2d2825',
+  cellBackground: '#3a3530',
+  tiles: tileColorsDark,
+  headerText: '#d4c9b8',
+  scoreCardBackground: '#2d2825',
+  scoreCardText: '#f9f6f2',
+  scoreCardLabel: '#8a8078',
+  buttonBackground: '#5a504a',
+  buttonText: '#f9f6f2',
+  modalOverlay: 'rgba(0, 0, 0, 0.65)',
+  modalBackground: '#2d2825',
+  modalText: '#d4c9b8',
+  modalSubText: '#8a8078',
+  tabBarBackground: '#1a1a1a',
+  tabBarActiveTint: '#d4c9b8',
+  tabBarInactiveTint: '#5a504a',
+  tabBarBorder: '#2d2825',
+};
