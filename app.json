@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "first-game",
-    "slug": "first-game",
+    "name": "2048 - Tall Order Games",
+    "slug": "2048",
     "scheme": "game2048",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -13,9 +13,13 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tallordergames.game2048",
+      "buildNumber": "1"
     },
     "android": {
+      "package": "com.tallordergames.game2048",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -27,8 +31,15 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
+    "privacyPolicyUrl": "https://tallorderdev.github.io/2048/privacy",
     "plugins": [
       "expo-router"
-    ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "69256da1-856e-4a48-a162-74491a7e5b4a"
+      }
+    }
   }
 }
